@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de pedidos</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <h1>Sistema de pedidos</h1>
+
+    <label for="producto">
+        Producto:
+    </label>
+
+    <select id="producto">
+        <option value="">Seleccione</option>
+        <option value="P001">P001 - Hamburguesa</option>
+        <option value="P002">P002 - Perro caliente</option>
+        <option value="P003">P003 - Sándwich</option>
+        <option value="P004">P004 - Papas fritas</option>
+        <option value="P005">P005 - Bebida</option>
+    </select>
+
+    <br /><br />
+
+    <label for="precio">
+        Precio unitario:
+    </label>
+
+    <input id="precio" type="text" value="$0" readonly>
+
+    <br /><br />
+
+    <label for="cantidad">
+        Cantidad:
+    </label>
+
+    <input id="cantidad" type="number" min="1" step="1">
+
+    <br /><br />
+
+    <p id="subtotal-actual">Subtotal: $0</p>
+
+    <button id="agregar">Agregar al pedido</button>
+    <button id="reiniciar">Nuevo pedido</button>
+
+    <h2>Resultado</h2>
+
+    <p id="mensaje"></p>
+    <div id="detalle"></div>
+    <p id="resumen"></p>
+
+    <script src="app.js"></script>
+</body>
+</html>
