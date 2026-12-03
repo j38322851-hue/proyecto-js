@@ -126,4 +126,4 @@ btnReiniciar.addEventListener("click", reiniciarPedido);
 mostrarPrecioYSubtotal();
 mostrarPedido();
 
-console.log(mostrarPedido);
+console.log(pedido);
