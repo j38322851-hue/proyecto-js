@@ -13,4 +13,9 @@
 6. Con el botón **Nuevo pedido** se limpia el arreglo y los campos para iniciar un registro nuevo.
 
 Estructura:
-proyecto-final/ ├──index.html ├──css/ │ └── estilos.css └──js/ └──app.js
+proyecto-final/ 
+├──index.html 
+├──css/  
+      └── estilos.css 
+└──js/ 
+    └──app.js
