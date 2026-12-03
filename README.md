@@ -13,4 +13,4 @@
 6. Con el botón **Nuevo pedido** se limpia el arreglo y los campos para iniciar un registro nuevo.
 
 Estructura:
-<img width="868" height="656" alt="image" src="https://github.com/user-attachments/assets/59705982-7264-4283-911a-24010a5ded15" />
+<img width="100" height="656" alt="image" src="https://github.com/user-attachments/assets/59705982-7264-4283-911a-24010a5ded15" />
